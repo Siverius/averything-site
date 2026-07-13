@@ -12,7 +12,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="AVeryThing">
   <meta property="og:title" content="DreamKeeper Privacy Policy">
-  <meta property="og:description" content="How DreamKeeper stores local records and how Google services process advertising and purchase data.">
+  <meta property="og:description" content="How DreamKeeper handles local records and how third-party services process advertising, purchase, website, and support data.">
   <meta property="og:url" content="https://siverius.github.io/averything-site/apps/dreamkeeper/privacy-policy.html">
   <meta property="og:image" content="https://siverius.github.io/averything-site/assets/averything-og.png">
   <meta property="og:image:type" content="image/png">
@@ -29,186 +29,207 @@
   <link rel="stylesheet" href="../../styles.css">
 </head>
 <body>
-  <!-- PUBLICATION BLOCKER: replace every square-bracketed legal placeholder before publishing. -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><nav class="nav" aria-label="Primary"><a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="32" height="32">AVeryThing</a><ul class="nav-links"><li><a href="../../index.html#apps">Apps</a></li><li><a href="privacy-policy.html" aria-current="page">Privacy</a></li><li><a href="terms-of-use.html">Terms</a></li></ul></nav></header>
-  <main id="main" class="legal">
-    <p class="eyebrow">DreamKeeper for Android</p>
-    <h1>Privacy Policy</h1>
-    <p class="meta"><strong>Effective date:</strong> July 13, 2026 · <strong>Last updated:</strong> July 13, 2026 · <strong>App release reviewed:</strong> 1.0.0+2</p>
-    <p>This Policy explains the processing performed by the production Android version of DreamKeeper and by this AVeryThing website. DreamKeeper is an offline-first baby sleep tracker for adult parents and guardians. Its core records stay on the device unless the user deliberately exports them.</p>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="32" height="32">AVeryThing</a>
+    <ul class="nav-links">
+      <li><a href="../../index.html#apps">Apps</a></li>
+      <li><a href="privacy-policy.html" aria-current="page">Privacy</a></li>
+      <li><a href="terms-of-use.html">Terms</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ol><li><a href="#developer">Developer and contact</a></li><li><a href="#definitions">Definitions</a></li><li><a href="#information">Information processed</a></li><li><a href="#local-storage">Local storage</a></li><li><a href="#export-import">Export and import</a></li><li><a href="#advertising">Advertising and consent</a></li><li><a href="#billing">Google Play Billing</a></li><li><a href="#notifications">Notifications</a></li><li><a href="#analytics">Analytics, diagnostics, and logs</a></li><li><a href="#website-support">Website and support</a></li><li><a href="#sharing">Recipients and sharing</a></li><li><a href="#legal-bases">Legal bases</a></li><li><a href="#transfers">International transfers</a></li><li><a href="#retention">Retention and deletion</a></li><li><a href="#rights">Privacy rights</a></li><li><a href="#children">Children's privacy</a></li><li><a href="#security">Security</a></li><li><a href="#services">Third-party services</a></li><li><a href="#changes">Changes</a></li><li><a href="#contact">Contact</a></li></ol></nav>
+<main id="main" class="legal">
+  <p class="eyebrow">DreamKeeper for Android</p>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> July 13, 2026 · <strong>Last updated:</strong> July 13, 2026 · <strong>App release reviewed:</strong> 1.0.0+2</p>
+  <p>This Privacy Policy explains how DreamKeeper and the AVeryThing website handle information. DreamKeeper is an offline-first baby sleep tracker intended for adult parents and guardians. Sleep records and child-card information remain on the user's device unless the user chooses to export or share them.</p>
 
-    <section id="developer">
-      <h2>1. Developer and contact</h2>
-      <p>DreamKeeper is developed and published under the AVeryThing brand by [LEGAL NAME], at [REGISTERED ADDRESS]. [LEGAL NAME] is the controller for personal data received through support, website operation, advertising administration, and purchase administration.</p>
-      <p>Privacy requests can be sent to [PRIVACY EMAIL]. Product support is available at <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a>.</p>
-    </section>
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <ol>
+      <li><a href="#developer">Developer and contact</a></li>
+      <li><a href="#scope">Scope and key distinction</a></li>
+      <li><a href="#local-data">Information stored locally</a></li>
+      <li><a href="#export-import">Export and import</a></li>
+      <li><a href="#advertising">Advertising and consent</a></li>
+      <li><a href="#billing">Google Play Billing</a></li>
+      <li><a href="#notifications">Notifications and widget</a></li>
+      <li><a href="#analytics">Analytics and diagnostics</a></li>
+      <li><a href="#website-support">Website and support</a></li>
+      <li><a href="#sharing">Third parties and sharing</a></li>
+      <li><a href="#legal-bases">Legal bases</a></li>
+      <li><a href="#retention">Retention and deletion</a></li>
+      <li><a href="#rights">Privacy rights</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#security">Security, changes, and contact</a></li>
+    </ol>
+  </nav>
 
-    <section id="definitions">
-      <h2>2. Definitions</h2>
-      <ul>
-        <li><strong>DreamKeeper</strong> or <strong>the app</strong> means the Android application with package name <code>com.averything.dreamkeeper</code>.</li>
-        <li><strong>Developer</strong>, <strong>we</strong>, or <strong>us</strong> means the controller identified in section 1.</li>
-        <li><strong>Core records</strong> means child cards, sleep sessions, locally derived history and rhythm estimates, app settings, and the local Plus-entitlement cache.</li>
-        <li><strong>Plus</strong> means the optional one-time, non-consumable Google Play entitlement identified as <code>dreamkeeper_plus_lifetime</code>.</li>
-        <li><strong>Service provider</strong> means a third party involved in advertising, consent, billing, hosting, document transfer, or email.</li>
-      </ul>
-    </section>
+  <section id="developer">
+    <h2>1. Developer and contact</h2>
+    <p>DreamKeeper is developed and published under the AVeryThing brand by <strong>JDG DZMITRY SERHIYENIA</strong>.</p>
+    <p>For privacy questions, rights requests, or product support, contact <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a>.</p>
+    <p>The developer is the controller for personal data received directly through support correspondence and for data processed in connection with operating this website and administering the app's advertising and purchases. The developer does not receive DreamKeeper's locally stored child-card or sleep records.</p>
+  </section>
 
-    <section id="information">
-      <h2>3. Information processed</h2>
-      <div class="table-scroll" role="region" aria-label="Information processed by DreamKeeper" tabindex="0"><table class="data-table"><thead><tr><th>Information</th><th>Source and location</th><th>Purpose</th><th>Choice</th></tr></thead><tbody>
-        <tr><td>Child-card ID, name, optional birth date, avatar emoji, card colour, archive state, and creation or update timestamps</td><td>Entered or selected by the adult user; stored in the private local database</td><td>Identify child cards and organise sleep records</td><td>A child card is required to record sleep. Birth date is optional.</td></tr>
-        <tr><td>Sleep-session ID, associated child-card ID, start and end times, and creation or update timestamps</td><td>Created when the user starts, stops, adds, edits, or imports a sleep session; stored in the private local database</td><td>Sleep tracking, history, statistics, and rhythm estimates</td><td>Created only when the user records sleep.</td></tr>
-        <tr><td>Theme, reminder settings, and a Boolean cache of the last Google Play Plus result</td><td>Selected by the user or returned by Google Play; stored in the private local database</td><td>Apply preferences, schedule local reminders, and avoid showing Free features while ownership is being refreshed</td><td>Reminder settings are optional and off by default. The entitlement cache is part of the purchase feature.</td></tr>
-        <tr><td>Child-card ID, name, avatar, sleeping state, last start or end time, and widget update time</td><td>Derived from core records; copied into app-private widget preferences on Android</td><td>Display and operate the optional home-screen widget</td><td>The user chooses whether to add the widget to the launcher.</td></tr>
-        <tr><td>Notification permission, schedule, title, and message</td><td>Generated on the device from reminder settings and recent sleep records; handled by Android</td><td>Deliver a selected nap-time or wake reminder</td><td>Optional and off by default.</td></tr>
-        <tr><td>IP address, approximate location inferred from IP, user product interactions, diagnostics, Android advertising ID, app set ID, and other applicable device or account identifiers</td><td>Collected and shared automatically by the Google Mobile Ads SDK when the Free version requests advertising</td><td>Advertising, ad measurement and analytics, fraud prevention, security, and compliance</td><td>Advertising stops after Plus ownership is confirmed. Consent and privacy choices are presented where the Google consent configuration requires them.</td></tr>
-        <tr><td>Consent status and advertising privacy choices</td><td>Processed by Google's User Messaging Platform and stored by Google components on the device</td><td>Determine whether an ad request is permitted and which advertising treatment applies</td><td>The available choices depend on the user's region and the published AdMob consent message.</td></tr>
-        <tr><td>Product ID, localised price, purchase status, transaction date, purchase token or verification data, and Google Play account context</td><td>Exchanged directly with Google Play during product queries, purchase, acknowledgement, ownership checks, and restore</td><td>Complete the one-time purchase, confirm current ownership, restore Plus, and prevent fraud</td><td>The purchase is optional.</td></tr>
-        <tr><td>Support email address, sender name, message, attachments, and email metadata</td><td>Provided by a person who contacts support; held by the developer's email provider</td><td>Answer the request, administer purchases, protect legal rights, and maintain service security</td><td>Optional. Do not send child sleep records or medical information to support.</td></tr>
-      </tbody></table></div>
-      <p>The app does not request or use precise location, contacts, camera, microphone, photos, health-platform permissions, or authentication credentials. It has no user account, developer-operated backend, cloud sync, family sharing, remote backup, product analytics service, or crash-reporting service.</p>
-    </section>
+  <section id="scope">
+    <h2>2. Scope and key distinction</h2>
+    <p>This Policy covers:</p>
+    <ul>
+      <li>information stored and processed locally by DreamKeeper;</li>
+      <li>information processed by Google services used for advertising, consent, and purchases;</li>
+      <li>information processed when a person visits the AVeryThing website or contacts support.</li>
+    </ul>
+    <p>DreamKeeper has no user accounts, developer-operated backend, cloud sync, family sharing, or remote backup. The developer cannot remotely access, correct, export, or delete information that exists only in the app's private local storage.</p>
+  </section>
 
-    <section id="local-storage">
-      <h2>4. Local storage, backup, and widget</h2>
-      <p>Core records are stored in a SQLite database inside DreamKeeper's private app storage. Android's app sandbox restricts ordinary access by other apps. DreamKeeper does not apply separate database-level encryption. Android system backup is disabled in the production manifest, so the operating system is instructed not to copy DreamKeeper app data into Android backup.</p>
-      <p>The app calculates seven-day history statistics and sleep-rhythm estimates on the device. These calculations do not leave the device. The launcher widget uses a separate app-private preference record containing the limited fields listed in section 3. Widget content is visible on the launcher to anyone who can view the unlocked device.</p>
-    </section>
+  <section id="local-data">
+    <h2>3. Information stored locally</h2>
+    <p>DreamKeeper may store the following information in the app's private local storage:</p>
+    <ul>
+      <li>child-card information, including an internal identifier, name, optional birth date, avatar, colour, archive status, and timestamps;</li>
+      <li>sleep sessions, including their associated child card, start and end times, and timestamps;</li>
+      <li>app preferences, theme, reminder settings, and locally calculated sleep history or rhythm estimates;</li>
+      <li>a limited local record of the most recently confirmed Plus entitlement status;</li>
+      <li>limited information needed to display the optional Android home-screen widget.</li>
+    </ul>
+    <p>These records are used only to provide the app's tracking, history, reminder, widget, and premium features. They are not sent to the developer or included in advertising or billing requests.</p>
+    <p>The app does not request access to precise location, contacts, camera, microphone, photos, health-platform data, or authentication credentials. Android system backup is disabled for DreamKeeper. The local database is not separately encrypted by the app, so users should protect their device with a screen lock.</p>
+  </section>
 
-    <section id="export-import">
-      <h2>5. Export and import</h2>
-      <p><strong>JSON backup.</strong> The user can create one JSON file containing every active and archived child card, every sleep session, theme and reminder settings, record identifiers, and timestamps. The Android document save interface lets the user choose local storage or an installed document provider such as Google Drive. The save plug-in creates an intermediate source file and deletes that source after the save operation finishes. The chosen destination keeps its copy under the destination provider's rules.</p>
-      <p><strong>CSV export.</strong> The app creates a child-profile CSV and a sleep-session CSV. They include child names, optional birth dates, profile presentation fields, archive state, sleep start and end times, and durations. The Android share sheet sends them only to the destination selected by the user. The sharing plug-in uses app cache files. It clears its previous share cache when another share begins; Android also clears cache according to system storage management. DreamKeeper does not promise immediate deletion of the current share cache.</p>
-      <p><strong>JSON import.</strong> The user selects a JSON document with the Android file picker. The app reads and validates it locally, shows a preview, and then merges it with local records or replaces local records according to the user's choice. CSV files cannot be imported. For content supplied through an Android document provider, the picker plug-in can create an app-cache copy. DreamKeeper does not explicitly delete that picker copy; it remains subject to Android cache cleanup, clearing app storage, or uninstalling the app.</p>
-      <p>DreamKeeper does not upload export or import content to the developer. A cloud document provider or receiving app receives the file only after the user selects it and applies its own privacy and retention terms.</p>
-    </section>
+  <section id="export-import">
+    <h2>4. Export and import</h2>
+    <p>DreamKeeper allows the user to export app data as JSON and selected records as CSV. JSON files can also be imported and either merged with or used to replace local records. CSV files cannot be imported.</p>
+    <p>Export and import operations are initiated by the user and handled locally. DreamKeeper may create temporary files in app-private storage or cache while preparing, reading, saving, or sharing a file. These temporary files are removed by the app or Android according to normal storage-management behaviour.</p>
+    <p>The developer does not receive exported or imported content. When the user saves or shares a file through another app or document provider, that recipient processes the file under its own privacy and retention rules. Files saved or shared outside DreamKeeper remain there until the user or the selected provider deletes them.</p>
+  </section>
 
-    <section id="advertising">
-      <h2>6. Google Mobile Ads and advertising consent</h2>
-      <p>The Free version contains one standard 320 × 50 Google AdMob banner position. The app sends a plain ad request after Google's User Messaging Platform reports that ads can be requested. Debug builds use Google's sample ad unit; release builds use the production AdMob app and banner identifiers.</p>
-      <p>The app configures ad requests as not child-directed, not directed to users under the age of consent, and limited to a maximum PG content rating. This configuration reflects the app's adult-only target audience. It does not send child-card fields, sleep-session records, reminder text, exports, or imported files in ad requests.</p>
-      <p>Google states that its Mobile Ads SDK automatically collects and shares IP address, user product interactions, diagnostics, and device or account identifiers for advertising, analytics, and fraud-prevention purposes. IP address can be used to estimate approximate location. Data is encrypted in transit by the Google SDK. The production manifest includes permissions for Internet access, network state, Android advertising ID, and Android Privacy Sandbox ad services because of the advertising SDK.</p>
-      <p>In the EEA, United Kingdom, and Switzerland, Google's published consent message supplies the vendor and purpose disclosures and records the user's choices. When Google marks a privacy-options entry as required, the Free version shows <strong>Settings → About → Privacy options</strong>. Plus removes banner ad requests and hides that entry after ownership is confirmed. Google keeps consent choices in local storage and applies its own retention rules to advertising data.</p>
-    </section>
+  <section id="advertising">
+    <h2>5. Google Mobile Ads and advertising consent</h2>
+    <p>The Free version displays a Google AdMob banner. DreamKeeper requests ads only after Google's User Messaging Platform indicates that an ad request is permitted. Banner ad requests stop after Plus ownership is confirmed.</p>
+    <p>The app is intended for adults and configures advertising as not child-directed and not directed to users under the applicable age of consent. It does not include child-card information, sleep records, reminder text, exported files, or imported files in ad requests.</p>
+    <p>When ads are requested, Google Mobile Ads and participating advertising partners may process information such as IP address, approximate location derived from IP, device or account identifiers, app interactions, diagnostics, and consent choices for ad delivery, measurement, fraud prevention, security, and compliance. The exact data, purposes, vendors, and available choices depend on the user's location and Google's published consent message.</p>
+    <p>Where required, DreamKeeper provides access to Google's privacy-options form. The entry point is shown when Google User Messaging Platform reports that privacy options are required, including after a Plus purchase where applicable.</p>
+  </section>
 
-    <section id="billing">
-      <h2>7. Google Play Billing and Plus</h2>
-      <p>Plus is an optional one-time Google Play purchase. It is not a monthly or annual subscription and does not renew. The app queries Google Play for the product's current localised price, opens Google's purchase interface, listens for purchase results, acknowledges completed purchases, checks currently owned purchases, and supports restoration through the same Google Play account.</p>
-      <p>Google Play handles the payment method and authoritative purchase record. DreamKeeper does not receive full card or bank details. The app receives purchase objects from the Play Billing client and uses the product ID and status to grant access. It stores only a Boolean last-known Plus status in the local database; it does not persist the purchase token, order ID, or payment details and does not send purchase data to a developer server. Current ownership is verified on the device through Google Play rather than through a developer backend.</p>
-    </section>
+  <section id="billing">
+    <h2>6. Google Play Billing and Plus</h2>
+    <p>Plus is an optional one-time Google Play purchase. It is not a subscription and does not renew automatically.</p>
+    <p>Google Play processes the payment method, transaction, purchase status, account context, and authoritative purchase record. DreamKeeper receives only the purchase information needed to display the product, complete and acknowledge the purchase, confirm ownership, and restore Plus through the same Google Play account. The app does not receive full card or bank details and does not send purchase data to a developer-operated server.</p>
+    <p>Refund eligibility and requests are handled under Google Play's applicable refund policies. The developer may also be able to administer orders through Google Play where permitted.</p>
+  </section>
 
-    <section id="notifications">
-      <h2>8. Local notifications</h2>
-      <p>Sleep rhythm reminders are a Plus feature, are off by default, and require the user to enable them. Android 13 and later asks for notification permission at that point. The app schedules inexact local notifications through Android; it does not use Firebase Cloud Messaging or another push-notification server and does not request exact-alarm permission.</p>
-      <p>Reminder text contains a locally calculated likely sleep time, usual wake time, or user-selected timer duration. It does not contain the child-card name. Notification delivery depends on Android permission, power management, and scheduling. The current Android manifest does not register the notification plug-in's reboot-rescheduling receivers, so this Policy does not promise that pending reminders survive a device reboot.</p>
-    </section>
+  <section id="notifications">
+    <h2>7. Local notifications and home-screen widget</h2>
+    <p>Sleep-rhythm reminders are optional Plus features and are off by default. When enabled, DreamKeeper calculates and schedules notifications locally through Android. It does not use Firebase Cloud Messaging or another remote push-notification server.</p>
+    <p>Notification delivery depends on Android permissions, power management, device settings, and system scheduling. Notification content may be visible to anyone who can view the device's lock screen, depending on the user's Android settings.</p>
+    <p>If the user adds the optional home-screen widget, DreamKeeper copies a limited subset of child-card and current sleep-state information to app-private widget storage. Widget content may be visible to anyone who can view the unlocked device.</p>
+  </section>
 
-    <section id="analytics">
-      <h2>9. Analytics, crash reporting, diagnostics, and logs</h2>
-      <p>DreamKeeper's own analytics interface is connected to a no-operation implementation. Semantic events in the source code are discarded. The app does not include Firebase Analytics, Firebase Crashlytics, Sentry, or another developer product-analytics or crash-reporting service.</p>
-      <p>App and plug-in failures can write diagnostic messages to Android system logs. DreamKeeper's messages cover notification and widget failures. The document-save plug-in also writes technical source-path and operation messages. These logs stay in the device's logging system unless the device owner, operating-system vendor, or a diagnostic tool separately collects them. The app does not intentionally place child names, sleep times, export contents, imported contents, or purchase tokens in its own log messages.</p>
-      <p>Google Mobile Ads and Google Play Billing include their own diagnostics and network telemetry as described by Google. Their processing is separate from DreamKeeper's disabled analytics interface.</p>
-    </section>
+  <section id="analytics">
+    <h2>8. Analytics and diagnostics</h2>
+    <p>DreamKeeper does not use a developer-operated product-analytics or crash-reporting service such as Firebase Analytics, Firebase Crashlytics, or Sentry.</p>
+    <p>The app, Android, Google Mobile Ads, Google Play Billing, and other platform components may generate technical diagnostic information or system logs. DreamKeeper does not intentionally include child names, sleep records, export contents, import contents, or payment details in its own diagnostic messages.</p>
+  </section>
 
-    <section id="website-support">
-      <h2>10. Website and support</h2>
-      <p>This website contains no analytics script, advertising tag, external font, contact form, or code that sets cookies. It is hosted by GitHub Pages. When a visitor requests a page, GitHub receives standard web-request information such as IP address, browser or device information, requested URL, and time of access for delivery, security, and operational logging under GitHub's Privacy Statement.</p>
-      <p>Support is provided through email. The developer receives only the information included by the sender and the metadata needed to deliver and answer the email. Support is not an automated crash-reporting channel and DreamKeeper does not attach app records automatically.</p>
-    </section>
+  <section id="website-support">
+    <h2>9. Website and support</h2>
+    <p>The AVeryThing website does not use analytics scripts, advertising tags, external fonts, contact forms, or first-party cookies. It is hosted by GitHub Pages. GitHub may process standard web-request information, such as IP address, browser or device information, requested URL, and request time, for delivery, security, and operational purposes under GitHub's privacy terms.</p>
+    <p>When a person contacts support, the developer and the email provider process the sender's email address, name, message, attachments, and delivery metadata as necessary to answer the request, administer purchases, maintain security, comply with legal obligations, or protect legal rights. Users should not send child sleep records or medical information unless it is necessary for their request.</p>
+  </section>
 
-    <section id="sharing">
-      <h2>11. Recipients and data sharing</h2>
-      <ul>
-        <li><strong>Google Mobile Ads and advertising partners</strong> receive the advertising and device data described in section 6 for ad delivery, measurement, analytics, fraud prevention, and compliance.</li>
-        <li><strong>Google's User Messaging Platform</strong> processes consent status and privacy choices.</li>
-        <li><strong>Google Play and Google Payments</strong> process product, purchase, account, payment, fraud, tax, and transaction information for the Plus purchase.</li>
-        <li><strong>GitHub/Microsoft</strong> hosts this website and processes web requests.</li>
-        <li><strong>The developer's email provider</strong> processes support correspondence.</li>
-        <li><strong>User-selected document providers and receiving apps</strong> receive exported files only through the save or share action initiated by the user.</li>
-      </ul>
-      <p>The developer does not sell child-card data or sleep records and does not receive those core records from the app.</p>
-    </section>
+  <section id="sharing">
+    <h2>10. Third parties and sharing</h2>
+    <p>Depending on the feature used, information may be processed by:</p>
+    <ul>
+      <li><strong>Google Mobile Ads and advertising partners</strong>, for advertising, measurement, consent, fraud prevention, security, and compliance;</li>
+      <li><strong>Google User Messaging Platform</strong>, for consent status and privacy choices;</li>
+      <li><strong>Google Play and Google Payments</strong>, for product information, purchases, refunds, payments, fraud prevention, tax, and transaction administration;</li>
+      <li><strong>GitHub/Microsoft</strong>, for website hosting and web-request processing;</li>
+      <li><strong>the developer's email provider</strong>, for support correspondence;</li>
+      <li><strong>user-selected apps and document providers</strong>, when the user exports, imports, saves, or shares a file.</li>
+    </ul>
+    <p>These providers may process information in countries outside the European Economic Area or United Kingdom using the safeguards described in their own privacy notices. The developer does not sell child-card or sleep records and does not receive those records from the app.</p>
+  </section>
 
-    <section id="legal-bases">
-      <h2>12. Legal bases under the GDPR and UK GDPR</h2>
-      <div class="table-scroll" role="region" aria-label="GDPR and UK GDPR legal bases" tabindex="0"><table class="data-table"><thead><tr><th>Processing</th><th>Legal basis</th></tr></thead><tbody>
-        <tr><td>On-device creation, storage, calculation, notification, import, and export requested by the adult user</td><td>Performance of the app contract and steps taken at the user's request</td></tr>
-        <tr><td>Advertising storage, personalised advertising, and vendor purposes presented in the European consent message</td><td>Consent where consent is required; the consent message identifies each available purpose and vendor basis</td></tr>
-        <tr><td>Limited advertising, measurement, security, and fraud prevention where the law permits processing without consent</td><td>Legitimate interests in funding the Free version, measuring delivery, and preventing fraud, balanced against user rights; consent overrides this basis where the law requires consent</td></tr>
-        <tr><td>Google Play product query, purchase, entitlement, acknowledgement, and restore</td><td>Performance of the purchase contract, compliance with legal obligations, and legitimate interests in preventing purchase fraud</td></tr>
-        <tr><td>Support correspondence</td><td>Steps taken at the sender's request, performance of the app contract, and legitimate interests in answering requests and protecting legal rights</td></tr>
-        <tr><td>Website delivery and security logging</td><td>Legitimate interests in publishing legal and product information and operating a secure website</td></tr>
-        <tr><td>Tax, accounting, regulatory, and legal-claim records</td><td>Legal obligation and legitimate interests in establishing, exercising, or defending legal claims</td></tr>
-      </tbody></table></div>
-      <p>A person can withdraw advertising consent through the privacy-options form when Google makes it available. Withdrawal does not affect processing completed before withdrawal. A person can object to processing based on legitimate interests by contacting the developer.</p>
-    </section>
+  <section id="legal-bases">
+    <h2>11. Legal bases under the GDPR and UK GDPR</h2>
+    <div class="table-scroll" role="region" aria-label="GDPR and UK GDPR legal bases" tabindex="0">
+      <table class="data-table">
+        <thead><tr><th>Processing</th><th>Legal basis</th></tr></thead>
+        <tbody>
+        <tr><td>Providing app functionality and administering the Plus purchase</td><td>Performance of a contract or steps taken at the user's request</td></tr>
+        <tr><td>Advertising storage, personalised advertising, and vendor purposes where consent is legally required</td><td>Consent, as presented through Google's consent form</td></tr>
+        <tr><td>Security, fraud prevention, service administration, and non-consent advertising purposes where permitted by law</td><td>Legitimate interests, except where consent or another legal basis is required</td></tr>
+        <tr><td>Support correspondence</td><td>Steps taken at the sender's request, performance of a contract, and legitimate interests in answering requests and protecting legal rights</td></tr>
+        <tr><td>Website delivery and security logging</td><td>Legitimate interests in publishing information and operating a secure website</td></tr>
+        <tr><td>Tax, accounting, regulatory, and legal-claim records</td><td>Legal obligations and legitimate interests in establishing, exercising, or defending legal claims</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Advertising consent can be changed through the privacy-options form whenever Google requires that form to be available. Withdrawing consent does not affect processing that occurred before withdrawal.</p>
+  </section>
 
-    <section id="transfers">
-      <h2>13. International transfers</h2>
-      <p>DreamKeeper has no developer-operated server. Google, GitHub/Microsoft, the developer's email provider, and user-selected export destinations operate infrastructure in multiple countries. Their published privacy notices describe the entities involved, processing locations, and safeguards used for transfers outside the EEA or United Kingdom. Core child-card and sleep records do not enter a developer transfer because the developer does not receive them.</p>
-    </section>
+  <section id="retention">
+    <h2>12. Retention and deletion</h2>
+    <ul>
+      <li><strong>Local app records:</strong> remain until the user deletes records, replaces them through import, clears app storage, or uninstalls DreamKeeper. Archiving a child card is not deletion.</li>
+      <li><strong>Settings, entitlement cache, widget data, and notification schedules:</strong> remain until changed, replaced, cancelled, app storage is cleared, or the app is uninstalled, subject to Android behaviour.</li>
+      <li><strong>Temporary files:</strong> may remain briefly in app-private storage or cache and are removed by DreamKeeper or Android through normal storage management.</li>
+      <li><strong>Exported files:</strong> remain with the chosen destination or receiving app until the user or provider deletes them.</li>
+      <li><strong>Support correspondence:</strong> is kept while the request is handled and afterwards only as needed for support continuity, security, legal obligations, accounting, or legal claims.</li>
+      <li><strong>Third-party information:</strong> is retained according to the relevant provider's privacy notice and account controls.</li>
+    </ul>
+    <p>DreamKeeper has no account-deletion process because it has no user accounts. Clearing app storage or uninstalling DreamKeeper normally removes its private local data, but does not delete files already saved or shared elsewhere.</p>
+  </section>
 
-    <section id="retention">
-      <h2>14. Retention and deletion</h2>
-      <ul>
-        <li><strong>Child cards:</strong> remain until app storage is cleared, the app is uninstalled, or a replace import removes them. Archiving retains the child card and its sleep history; it is not deletion.</li>
-        <li><strong>Sleep sessions:</strong> remain until individually deleted, removed by a replace import, app storage is cleared, or the app is uninstalled.</li>
-        <li><strong>Settings and Plus cache:</strong> remain until changed, reconciled with Google Play, app storage is cleared, or the app is uninstalled.</li>
-        <li><strong>Widget data:</strong> is replaced when the app republishes widget state and is removed when app storage is cleared or the app is uninstalled.</li>
-        <li><strong>Notification schedules:</strong> remain until delivered, cancelled, app storage is cleared, or the app is uninstalled, subject to Android's scheduling behavior.</li>
-        <li><strong>Temporary transfer files:</strong> follow the precise behavior in section 5. The JSON save source is deleted after the operation; current CSV share cache and import-picker cache are not explicitly deleted by DreamKeeper.</li>
-        <li><strong>User-owned exports:</strong> remain at the selected destination until the user or destination provider deletes them.</li>
-        <li><strong>Support correspondence:</strong> is kept while the request is handled and afterward only for support continuity, security, legal obligations, or legal claims. It is deleted or anonymised when those purposes end.</li>
-        <li><strong>Google, GitHub/Microsoft, document providers, receiving apps, and email providers:</strong> apply the retention periods in their own notices and account controls.</li>
-      </ul>
-      <p>DreamKeeper has no account, so there is no account-deletion process. Clearing DreamKeeper storage or uninstalling it normally removes its private local data. Those actions do not delete files already saved or shared elsewhere.</p>
-    </section>
+  <section id="rights">
+    <h2>13. Privacy rights</h2>
+    <p>Where the GDPR or UK GDPR applies, a data subject may have rights of access, rectification, erasure, restriction, portability, objection, and withdrawal of consent, subject to applicable conditions and exceptions. A data subject may also complain to the competent data-protection authority.</p>
+    <p>Requests concerning information received by the developer can be sent to <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a>. The developer cannot access or act on records that exist only on the user's device. Users control those records through DreamKeeper, Android's clear-storage function, uninstalling the app, and the destinations to which they export files.</p>
+    <p>Google advertising choices, Google account information, and Google Play purchase information are managed through DreamKeeper's privacy-options form where available, Android settings, Google Play, and Google account controls.</p>
+  </section>
 
-    <section id="rights">
-      <h2>15. Privacy rights</h2>
-      <p>Under the GDPR and UK GDPR, a data subject has rights of access, rectification, erasure, restriction, portability, objection, and withdrawal of consent, subject to the conditions and exceptions in applicable law. A data subject also has the right to complain to the competent data-protection authority.</p>
-      <p>Send a request concerning information received by the developer to [PRIVACY EMAIL]. The developer cannot remotely access, correct, export, or delete core records that exist only on the user's device. The user controls those records through the app, Android's clear-storage function, uninstall, and the selected export destinations. Google privacy choices and Google account information are controlled through the UMP form, Android settings, Google Play, and Google account controls.</p>
-    </section>
+  <section id="children">
+    <h2>14. Children's privacy</h2>
+    <p>DreamKeeper is intended for adult parents and guardians, not for direct or independent use by children. An adult user who enters information about a child is responsible for having parental responsibility or another lawful authority to do so.</p>
+    <p>The app does not ask a child to create an account, contact the developer, make a purchase, choose advertising consent, or share a file. Child-card and sleep records stay on the device and are not included in advertising or billing requests.</p>
+    <p>If a parent or guardian believes that a child has sent personal information to support, they should contact <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a> so the information can be reviewed and, where appropriate, deleted.</p>
+  </section>
 
-    <section id="children">
-      <h2>16. Children's privacy</h2>
-      <p>DreamKeeper is designed for adult parents and guardians, not for direct use by children. The adult user enters information about a child and is responsible for having parental responsibility or another lawful authority to do so. The app does not ask a child to create an account, contact the developer, make a purchase, select advertising consent, or share a file.</p>
-      <p>Child-card and sleep data stays on the device and is not included in Google ad or billing requests. The advertising configuration expressly marks the app as not child-directed and not for users under the age of consent. If the app is offered to children or if children are included in the Google Play target audience, the present advertising configuration is not suitable and must be changed before publication.</p>
-      <p>For United States users, the present adult-directed design does not intentionally collect personal information online from a child under 13. A parent or guardian who believes a child sent personal information to support should contact the developer for review and deletion.</p>
-    </section>
+  <section id="security">
+    <h2>15. Security, changes, and contact</h2>
+    <p>DreamKeeper reduces exposure by using app-private storage, disabling Android system backup, omitting user accounts and a developer-operated backend, keeping calculations local, and excluding local child-card and sleep records from advertising and billing requests. No storage or transmission method can guarantee absolute security.</p>
+    <p>This Policy may be updated when DreamKeeper's features, service providers, or legal obligations change. The effective and last-updated dates at the top identify the current version. Material changes will be communicated through the app, Google Play listing, website, or another appropriate channel when required.</p>
+    <p>For privacy questions or rights requests, contact <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a>.</p>
+  </section>
 
-    <section id="security">
-      <h2>17. Security</h2>
-      <p>DreamKeeper reduces exposure by using app-private storage, disabling Android system backup, omitting user accounts and a developer backend, keeping calculations local, and excluding core records from ad and billing requests. Google SDK connections use transport encryption. The local database is not separately encrypted by DreamKeeper.</p>
-      <p>Users should protect the device with a screen lock, consider what the launcher widget reveals, keep the operating system current, and choose export destinations carefully. No storage or transmission method provides absolute security.</p>
-    </section>
+  <section id="services">
+    <h2>Third-party privacy information</h2>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" rel="external">Google Privacy Policy</a></li>
+      <li><a href="https://play.google.com/about/play-terms/" rel="external">Google Play Terms of Service</a></li>
+      <li><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="external">Google Payments Privacy Notice</a></li>
+      <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="external">Google Mobile Ads data disclosure</a></li>
+      <li><a href="https://support.google.com/admob/answer/10113207?hl=en" rel="external">Google AdMob privacy messaging</a></li>
+      <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="external">GitHub General Privacy Statement</a></li>
+    </ul>
+  </section>
+</main>
 
-    <section id="services">
-      <h2>18. Third-party services</h2>
-      <ul>
-        <li><a href="https://policies.google.com/privacy" rel="external">Google Privacy Policy</a></li>
-        <li><a href="https://play.google.com/about/play-terms/" rel="external">Google Play Terms of Service</a></li>
-        <li><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="external">Google Payments Privacy Notice</a></li>
-        <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="external">Google Mobile Ads data disclosure</a></li>
-        <li><a href="https://support.google.com/admob/answer/10113207?hl=en" rel="external">Google AdMob European regulations messages</a></li>
-        <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="external">GitHub General Privacy Statement</a></li>
-      </ul>
-    </section>
-
-    <section id="changes">
-      <h2>19. Changes to this Policy</h2>
-      <p>The effective and last-updated dates identify the current version. The developer updates this Policy when app processing, service providers, or legal duties change. Material changes are presented through the app, Google Play listing, or another direct channel when applicable law requires notice or renewed consent.</p>
-    </section>
-
-    <section id="contact">
-      <h2>20. Contact</h2>
-      <p>Send privacy questions and rights requests to [PRIVACY EMAIL] or by post to [LEGAL NAME], [REGISTERED ADDRESS].</p>
-    </section>
-  </main>
-  <footer class="site-footer"><div><p>© 2026 AVeryThing · <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a></p><nav class="footer-links" aria-label="Legal"><a href="index.html">DreamKeeper</a><a href="terms-of-use.html">Terms</a><a href="legal-notice.html">Legal notice</a><a href="open-source-notices.html">Open source</a></nav></div></footer>
+<footer class="site-footer">
+  <div>
+    <p>© 2026 AVeryThing · <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a></p>
+    <nav class="footer-links" aria-label="Legal">
+      <a href="index.html">DreamKeeper</a>
+      <a href="terms-of-use.html">Terms</a>
+      <a href="legal-notice.html">Legal notice</a>
+      <a href="open-source-notices.html">Open source</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
