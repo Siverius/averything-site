@@ -58,7 +58,10 @@ h3 { font-size: 1.2rem; }
 .toc { margin-block: 2rem 3rem; padding: 1.2rem 1.4rem; border: 1px solid var(--border); border-radius: .55rem; background: var(--surface); }
 .toc h2 { margin: 0 0 .6rem; padding: 0; border: 0; font-size: 1.15rem; }
 .toc ol { columns: 2; padding-left: 1.3rem; }
-.todo { display: inline-block; padding: .08rem .35rem; border: 1px solid #a84f19; border-radius: .2rem; color: #7b3511; background: #fff2e9; font-weight: 750; }
+.data-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.data-table th, .data-table td { padding: .65rem; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+.data-table th { background: var(--surface); }
+.table-scroll { overflow-x: auto; }
 .site-footer { border-top: 1px solid var(--border); }
 .site-footer > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.5rem; }
 .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
@@ -75,7 +78,6 @@ h3 { font-size: 1.2rem; }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #172126; --surface: #202d33; --text: #f1eee6; --muted: #bdc6c5; --accent: #80b9ba; --accent-strong: #9acacc; --border: #3c4a4f; --focus: #f0ae73; }
   .button { color: #102126; background: var(--accent-strong); }
-  .todo { color: #ffd1ae; background: #462718; border-color: #f0ae73; }
 }
 @media print {
   :root { --bg: #fff; --surface: #fff; --text: #111; --muted: #333; --accent: #174f55; --accent-strong: #174f55; --border: #bbb; }

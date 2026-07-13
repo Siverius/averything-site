@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- PLACEHOLDER: replace https://example.github.io/averything-site/ with the final public base URL. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.github.io/averything-site/</loc></url>
-  <url><loc>https://example.github.io/averything-site/apps/dreamkeeper/</loc></url>
-  <url><loc>https://example.github.io/averything-site/apps/dreamkeeper/privacy-policy.html</loc></url>
-  <url><loc>https://example.github.io/averything-site/apps/dreamkeeper/terms-of-use.html</loc></url>
+  <url><loc>https://siverius.github.io/averything-site/</loc></url>
+  <url><loc>https://siverius.github.io/averything-site/apps/dreamkeeper/</loc></url>
+  <url><loc>https://siverius.github.io/averything-site/apps/dreamkeeper/privacy-policy.html</loc></url>
+  <url><loc>https://siverius.github.io/averything-site/apps/dreamkeeper/terms-of-use.html</loc></url>
+  <url><loc>https://siverius.github.io/averything-site/apps/dreamkeeper/legal-notice.html</loc></url>
+  <url><loc>https://siverius.github.io/averything-site/apps/dreamkeeper/open-source-notices.html</loc></url>
 </urlset>

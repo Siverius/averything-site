@@ -1,5 +1,4 @@
-# PLACEHOLDER: replace https://example.github.io/averything-site/ with the final public base URL.
 User-agent: *
 Allow: /
 
-Sitemap: https://example.github.io/averything-site/sitemap.xml
+Sitemap: https://siverius.github.io/averything-site/sitemap.xml
