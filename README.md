@@ -4,53 +4,47 @@ A dependency-free static website for AVeryThing and DreamKeeper. It uses plain H
 
 ## Before publishing
 
-### 1. Replace the support email
+### 1. Support email
 
-Search the entire repository for `support@example.com` and replace every occurrence with a monitored support address. This includes visible text and `mailto:` links.
+The configured support email is `support@chlobystop.pl`. If it changes, replace every occurrence, including visible text and `mailto:` links.
 
-### 2. Replace the placeholder base URL
+### 2. Public base URL
 
-The single placeholder value is:
+The configured GitHub Pages base URL is:
 
 ```text
-https://example.github.io/averything-site/
+https://siverius.github.io/averything-site/
 ```
 
-Search the entire repository for that exact value and replace every occurrence with the final public base URL, including the trailing slash. It appears in canonical links, Open Graph metadata, JSON-LD, `robots.txt`, and `sitemap.xml`. Comments marked `SITE_BASE_URL` or `PLACEHOLDER` identify these locations.
-
-If the GitHub username and repository are actually `example` and `averything-site`, no replacement is needed. Otherwise, for a project site use `https://USERNAME.github.io/REPOSITORY/`.
+The homepage canonical URL is `https://siverius.github.io/averything-site/`. If the public location changes, update canonical links, Open Graph metadata, JSON-LD, `robots.txt`, and `sitemap.xml`.
 
 ### 3. Review the legal pages
 
-Read both `apps/dreamkeeper/privacy-policy.html` and `apps/dreamkeeper/terms-of-use.html` against the final production app, SDK settings, store listing, and the laws that apply to the developer. Search for `TODO` and resolve every marked item. In particular:
+Read both `apps/dreamkeeper/privacy-policy.html` and `apps/dreamkeeper/terms-of-use.html` against the final production app, SDK settings, store listing, and the laws that apply to the developer. In particular:
 
 - confirm the support contact and any developer information required by applicable law;
 - confirm AdMob, Google Play services, billing, notification, export, and data behavior;
-- confirm Premium products, billing periods, trials, purchase restoration, and cancellation wording;
+- confirm Plus product configuration, purchase restoration, and refund wording;
 - choose and insert the governing law and venue after appropriate advice.
 
-This template is practical publication content, not a substitute for legal advice.
+The legal pages are tied to DreamKeeper 1.0.0+2. Review them again whenever app behavior or service configuration changes.
 
 ## Publish with GitHub Pages
 
-### 4. Create a repository
+### 4. Repository
 
-On GitHub, create a new repository (for example, `averything-site`). Do not initialize it with generated files if this folder is already under Git version control.
+The configured origin is `git@github.com:siverius/averything-site.git` and GitHub Pages publishes from this repository.
 
-### 5. Commit and push
+### 5. Commit and push reviewed changes
 
 From this directory, run:
 
 ```sh
-git init
-git add index.html styles.css robots.txt sitemap.xml README.md assets apps
-git commit -m "Create AVeryThing static website"
-git branch -M main
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git status --short
+git add README.md index.html styles.css robots.txt sitemap.xml assets apps
+git commit -m "Update AVeryThing publication website"
 git push -u origin main
 ```
-
-If a repository, remote, or `main` branch already exists, adapt those commands instead of recreating it.
 
 ### 6. Enable GitHub Pages
 
@@ -61,10 +55,10 @@ In the GitHub repository, open **Settings → Pages**. Under **Build and deploym
 Open all four public pages and check navigation, styling, mobile layout, and legal content:
 
 ```text
-https://example.github.io/averything-site/
-https://example.github.io/averything-site/apps/dreamkeeper/
-https://example.github.io/averything-site/apps/dreamkeeper/privacy-policy.html
-https://example.github.io/averything-site/apps/dreamkeeper/terms-of-use.html
+https://siverius.github.io/averything-site/
+https://siverius.github.io/averything-site/apps/dreamkeeper/
+https://siverius.github.io/averything-site/apps/dreamkeeper/privacy-policy.html
+https://siverius.github.io/averything-site/apps/dreamkeeper/terms-of-use.html
 ```
 
 Also open `robots.txt` and `sitemap.xml` at the site root and confirm their URLs use the final domain and repository path.
@@ -74,14 +68,14 @@ Also open `robots.txt` and `sitemap.xml` at the site root and confirm their URLs
 After the site is publicly available, enter the full Privacy Policy URL in the relevant Google Play Console app-content/privacy-policy field:
 
 ```text
-https://example.github.io/averything-site/apps/dreamkeeper/privacy-policy.html
+https://siverius.github.io/averything-site/apps/dreamkeeper/privacy-policy.html
 ```
 
-Use the real published base URL, not the placeholder. Ensure the page remains public, accessible without sign-in, and consistent with the app’s Data safety answers.
+Ensure the page remains public, accessible without sign-in, and consistent with the app’s Data safety answers.
 
 ### 9. Add a custom domain later
 
-Configure the custom domain in **Settings → Pages** and follow GitHub’s DNS instructions. Add the generated `CNAME` file to version control if GitHub does not commit it automatically. Then replace the placeholder/current base URL in metadata, `robots.txt`, and `sitemap.xml` with `https://your-domain.example/`. The relative page links and directory structure do not need to change.
+Configure the custom domain in **Settings → Pages** and follow GitHub’s DNS instructions. Add the generated `CNAME` file to version control if GitHub does not commit it automatically. Then replace the current GitHub Pages base URL in metadata, `robots.txt`, and `sitemap.xml` with the final custom-domain URL. The relative page links and directory structure do not need to change.
 
 ## Test locally
 
@@ -111,4 +105,6 @@ assets/logo.svg
 apps/dreamkeeper/index.html
 apps/dreamkeeper/privacy-policy.html
 apps/dreamkeeper/terms-of-use.html
+apps/dreamkeeper/legal-notice.html
+apps/dreamkeeper/open-source-notices.html
 ```
