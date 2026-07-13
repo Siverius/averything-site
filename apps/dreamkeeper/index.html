@@ -1,16 +1,110 @@
-<!doctype html><html lang="en"><head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f4ed" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#172126" media="(prefers-color-scheme: dark)">
-  <title>DreamKeeper — Simple baby sleep tracking</title><meta name="description" content="DreamKeeper is a simple baby sleep tracker designed for tired parents, with local storage and optional data export.">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ed" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#172126" media="(prefers-color-scheme: dark)">
+  <title>DreamKeeper — Baby sleep tracker for Android</title>
+  <meta name="description" content="DreamKeeper is a simple Android baby sleep tracker for parents and guardians, with local-first records, multiple child cards, history, and data export.">
   <link rel="canonical" href="https://siverius.github.io/averything-site/apps/dreamkeeper/">
-  <meta property="og:type" content="website"><meta property="og:site_name" content="AVeryThing"><meta property="og:title" content="DreamKeeper — Simple baby sleep tracking"><meta property="og:description" content="A simple baby sleep tracker designed for tired parents."><meta property="og:url" content="https://siverius.github.io/averything-site/apps/dreamkeeper/"><meta property="og:image" content="https://siverius.github.io/averything-site/assets/dreamkeeper-og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DreamKeeper","applicationCategory":"HealthApplication","operatingSystem":"Android","description":"A baby sleep tracker for adult parents and guardians.","url":"https://siverius.github.io/averything-site/apps/dreamkeeper/","author":{"@type":"Organization","name":"{{LEGAL_ENTITY}}"},"audience":{"@type":"PeopleAudience","suggestedMinAge":18},"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free version with one banner advertising position"},{"@type":"Offer","description":"Optional one-time, non-renewing DreamKeeper Plus purchase; local price shown in Google Play"}]}</script>
-</head><body>
-  <a class="skip-link" href="#main">Skip to content</a><header class="site-header"><nav class="nav" aria-label="Primary"><a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="32" height="32">AVeryThing</a><ul class="nav-links"><li><a href="../../index.html#apps">Apps</a></li><li><a href="privacy-policy.html">Privacy</a></li><li><a href="terms-of-use.html">Terms</a></li></ul></nav></header>
-  <main id="main"><section class="hero"><p class="eyebrow">AVeryThing app</p><h1>DreamKeeper</h1><p class="lead">A simple baby sleep tracker designed for tired parents.</p><p>Start a sleep timer with a tap, add or correct records later, and review sleep history and statistics. DreamKeeper keeps the routine practical and the information easy to reach.</p></section>
-  <section><h2>What it includes</h2><ul class="feature-list"><li>Start and stop sleep tracking</li><li>Manual sleep entry, editing, and deletion</li><li>Rolling seven-day sleep history and statistics</li><li>Multiple active and archived child cards</li><li>Local rhythm reminders for Plus users</li><li>JSON backup export, merge, and replace import</li><li>CSV profile and session export</li><li>Optional one-time, non-renewing DreamKeeper Plus purchase</li><li>One banner position in the Free version</li></ul></section>
-  <aside class="note" aria-labelledby="privacy-note"><h2 id="privacy-note">Your records stay close</h2><p>Core sleep data is stored locally on your device, Android system backup is disabled, and no account is required. DreamKeeper sends no sleep records or child-card details to the developer. A JSON or CSV file goes to another destination only after you choose a save or share action. Google advertising and Google Play services process technical, advertising, and purchase information as described in the Privacy Policy.</p></aside>
-  <section><h2>Important details</h2><p>DreamKeeper is a tracking tool for parents and guardians. It is not medical software and does not provide medical advice.</p><p><a href="privacy-policy.html">Read the Privacy Policy</a> · <a href="terms-of-use.html">Read the Terms of Use</a></p></section></main>
-  <footer class="site-footer"><div><p>© <span id="year">2026</span> AVeryThing · <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a></p><nav class="footer-links" aria-label="Legal"><a href="privacy-policy.html">Privacy</a><a href="terms-of-use.html">Terms</a><a href="legal-notice.html">Legal notice</a><a href="open-source-notices.html">Open source</a></nav></div></footer><script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body></html>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="AVeryThing">
+  <meta property="og:title" content="DreamKeeper — Baby sleep tracker for Android">
+  <meta property="og:description" content="Start and stop baby sleep sessions, correct records, and review recent history. Designed for parents and guardians.">
+  <meta property="og:url" content="https://siverius.github.io/averything-site/apps/dreamkeeper/">
+  <meta property="og:image" content="https://siverius.github.io/averything-site/assets/dreamkeeper-og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DreamKeeper — simple baby sleep tracking">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DreamKeeper — Baby sleep tracker for Android">
+  <meta name="twitter:description" content="Simple, local-first baby sleep tracking for parents and guardians.">
+  <meta name="twitter:image" content="https://siverius.github.io/averything-site/assets/dreamkeeper-og.png">
+  <meta name="twitter:image:alt" content="DreamKeeper — simple baby sleep tracking">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../../styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "DreamKeeper",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android",
+      "description": "A local-first baby sleep tracker for adult parents and guardians.",
+      "url": "https://siverius.github.io/averything-site/apps/dreamkeeper/",
+      "brand": {
+        "@type": "Brand",
+        "name": "AVeryThing",
+        "url": "https://siverius.github.io/averything-site/"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "suggestedMinAge": 18
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="../../index.html"><img src="../../assets/logo.svg" alt="" width="32" height="32">AVeryThing</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html#apps">Apps</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="terms-of-use.html">Terms</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="dreamkeeper-title">
+      <p class="eyebrow">Baby sleep tracker for Android</p>
+      <h1 id="dreamkeeper-title">DreamKeeper</h1>
+      <p class="lead">Record when your baby sleeps and review recent history without turning a simple routine into a complicated one.</p>
+      <p>DreamKeeper is made for parents and guardians. Start a sleep session with a tap, add or correct records later, and keep separate cards for more than one child.</p>
+      <p class="store-status"><strong>Coming soon on Android</strong><span>A Google Play link will be added when the listing is live.</span></p>
+    </section>
+
+    <section aria-labelledby="features-title">
+      <h2 id="features-title">What it includes</h2>
+      <ul class="feature-list">
+        <li>Start and stop sleep tracking</li>
+        <li>Manual sleep entry, editing, and deletion</li>
+        <li>Rolling seven-day sleep history and statistics</li>
+        <li>Multiple active and archived child cards</li>
+        <li>Local rhythm reminders for Plus users</li>
+        <li>JSON backup export, merge, and replace import</li>
+        <li>CSV profile and session export</li>
+        <li>Optional one-time DreamKeeper Plus purchase</li>
+        <li>One banner ad position in the Free version</li>
+      </ul>
+    </section>
+
+    <aside class="note" aria-labelledby="privacy-note">
+      <h2 id="privacy-note">Your records stay close</h2>
+      <p>Core sleep data is stored locally on your device, Android system backup is disabled, and no account is required. DreamKeeper does not send sleep records or child-card details to the developer. Files leave the app only after you choose a save, share, or import destination. Google advertising and Google Play services process technical, advertising, and purchase information as described in the Privacy Policy.</p>
+    </aside>
+
+    <section aria-labelledby="details-title">
+      <h2 id="details-title">Important details</h2>
+      <p>DreamKeeper is a tracking tool for parents and guardians. It is not medical software and does not provide medical advice, diagnosis, or recommendations.</p>
+      <p><a href="privacy-policy.html">Read the Privacy Policy</a> · <a href="terms-of-use.html">Read the Terms of Use</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p>© 2026 AVeryThing · <a href="mailto:support@chlobystop.pl">support@chlobystop.pl</a></p>
+      <nav class="footer-links" aria-label="Legal">
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms-of-use.html">Terms</a>
+        <a href="legal-notice.html">Legal notice</a>
+        <a href="open-source-notices.html">Open source</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

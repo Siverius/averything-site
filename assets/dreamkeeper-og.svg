@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">DreamKeeper</title>
+  <desc id="desc">Simple baby sleep tracking for parents and guardians</desc>
+  <rect width="1200" height="630" fill="#f7f4ed"/>
+  <rect x="88" y="220" width="190" height="190" rx="46" fill="#286c73"/>
+  <path d="M138 354l39-84h12l39 84h-24l-8-18h-27l-7 18h-24zm39-39h12l-6-15-6 15z" fill="#fffdf8"/>
+  <text x="340" y="250" fill="#286c73" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" letter-spacing="4">AVERYTHING</text>
+  <text x="340" y="343" fill="#172126" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700">DreamKeeper</text>
+  <text x="340" y="402" fill="#53666b" font-family="Arial, Helvetica, sans-serif" font-size="38">Simple baby sleep tracking</text>
+</svg>

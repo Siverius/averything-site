@@ -1,110 +1,139 @@
 # AVeryThing website
 
-A dependency-free static website for AVeryThing and DreamKeeper. It uses plain HTML, CSS, and one small progressive-enhancement script for the footer year. There are no cookies, analytics, trackers, external fonts, external scripts, or build steps.
+The publication website for AVeryThing, a family-made collection of focused mobile apps. The first product is DreamKeeper, an Android baby sleep tracker for parents and guardians.
 
-## Before publishing
+The site uses plain HTML and CSS. It has no build step, runtime dependency, cookies, analytics, advertising, external fonts, external scripts, contact form, or backend. This keeps it fast and directly compatible with GitHub Pages.
 
-### 1. Support email
+## Publication blockers
 
-The configured support email is `support@chlobystop.pl`. If it changes, replace every occurrence, including visible text and `mailto:` links.
+The legal pages intentionally contain visible placeholders because the repository does not confirm the required publisher details. **Do not publish the legal pages or submit their URLs to Google Play until every placeholder is replaced and reviewed:**
 
-### 2. Public base URL
+- `[LEGAL NAME]`
+- `[REGISTERED ADDRESS]`
+- `[PRIVACY EMAIL]`
+- `[GOVERNING LAW / JURISDICTION]`
 
-The configured GitHub Pages base URL is:
-
-```text
-https://siverius.github.io/averything-site/
-```
-
-The homepage canonical URL is `https://siverius.github.io/averything-site/`. If the public location changes, update canonical links, Open Graph metadata, JSON-LD, `robots.txt`, and `sitemap.xml`.
-
-### 3. Review the legal pages
-
-Read both `apps/dreamkeeper/privacy-policy.html` and `apps/dreamkeeper/terms-of-use.html` against the final production app, SDK settings, store listing, and the laws that apply to the developer. In particular:
-
-- confirm the support contact and any developer information required by applicable law;
-- confirm AdMob, Google Play services, billing, notification, export, and data behavior;
-- confirm Plus product configuration, purchase restoration, and refund wording;
-- choose and insert the governing law and venue after appropriate advice.
-
-The legal pages are tied to DreamKeeper 1.0.0+2. Review them again whenever app behavior or service configuration changes.
-
-## Publish with GitHub Pages
-
-### 4. Repository
-
-The configured origin is `git@github.com:siverius/averything-site.git` and GitHub Pages publishes from this repository.
-
-### 5. Commit and push reviewed changes
-
-From this directory, run:
+Search for all remaining placeholders with:
 
 ```sh
-git status --short
-git add README.md index.html styles.css robots.txt sitemap.xml assets apps
-git commit -m "Update AVeryThing publication website"
-git push -u origin main
+rg -n '\[(LEGAL NAME|REGISTERED ADDRESS|PRIVACY EMAIL|GOVERNING LAW / JURISDICTION)\]'
 ```
 
-### 6. Enable GitHub Pages
+The configured support address is `support@chlobystop.pl`. Confirm that this mailbox is monitored before release. The privacy address may be the same mailbox, but that must be an explicit publisher decision.
 
-In the GitHub repository, open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, choose the `main` branch and `/ (root)` folder, then save. Wait for GitHub to report the published address.
+The public base URL is currently `https://siverius.github.io/averything-site/`. Confirm that this is the final production URL. If it changes, update every canonical URL, Open Graph and Twitter image URL, JSON-LD URL, `robots.txt`, and `sitemap.xml`.
 
-### 7. Verify the published URLs
-
-Open all four public pages and check navigation, styling, mobile layout, and legal content:
+## Project structure
 
 ```text
-https://siverius.github.io/averything-site/
-https://siverius.github.io/averything-site/apps/dreamkeeper/
-https://siverius.github.io/averything-site/apps/dreamkeeper/privacy-policy.html
-https://siverius.github.io/averything-site/apps/dreamkeeper/terms-of-use.html
+index.html                              Brand homepage and app catalogue
+styles.css                              Shared responsive styles and themes
+robots.txt                              Crawler rules and sitemap location
+sitemap.xml                             Canonical public page list
+assets/logo.svg                         Header logo
+assets/favicon.svg                      Browser favicon source
+assets/apple-touch-icon.png             iOS home-screen icon
+assets/averything-og.svg                Editable brand social-card source
+assets/averything-og.png                Published brand social card
+assets/dreamkeeper-og.svg               Editable DreamKeeper social-card source
+assets/dreamkeeper-og.png               Published DreamKeeper social card
+apps/dreamkeeper/index.html             DreamKeeper product page
+apps/dreamkeeper/privacy-policy.html    App and website Privacy Policy
+apps/dreamkeeper/terms-of-use.html      App Terms of Use
+apps/dreamkeeper/legal-notice.html      Publisher and contact disclosure
+apps/dreamkeeper/open-source-notices.html
 ```
 
-Also open `robots.txt` and `sitemap.xml` at the site root and confirm their URLs use the final domain and repository path.
+There is no web app manifest because this site is not offered as an installable PWA. App-store icons and screenshots should be added only when real, approved assets are available.
 
-### 8. Add the policy to Google Play Console
+## Run locally
 
-After the site is publicly available, enter the full Privacy Policy URL in the relevant Google Play Console app-content/privacy-policy field:
-
-```text
-https://siverius.github.io/averything-site/apps/dreamkeeper/privacy-policy.html
-```
-
-Ensure the page remains public, accessible without sign-in, and consistent with the app’s Data safety answers.
-
-### 9. Add a custom domain later
-
-Configure the custom domain in **Settings → Pages** and follow GitHub’s DNS instructions. Add the generated `CNAME` file to version control if GitHub does not commit it automatically. Then replace the current GitHub Pages base URL in metadata, `robots.txt`, and `sitemap.xml` with the final custom-domain URL. The relative page links and directory structure do not need to change.
-
-## Test locally
-
-### 10. Direct-file test
-
-Open `index.html` directly in a browser. All navigation and assets use relative paths, so the pages work without a server.
-
-For a closer GitHub Pages test, serve the parent directory so the repository name remains in the URL:
+The pages work when opened directly because internal links and assets use relative paths. To reproduce the GitHub Pages repository subpath more closely, serve the parent directory:
 
 ```sh
 cd ..
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000/averything-site/`. Test at a 320px viewport, with keyboard-only navigation, in light and dark modes, with reduced motion enabled, and using print preview on both legal pages.
+Open `http://127.0.0.1:8000/averything-site/`.
 
-## Site files
+Check at 320, 360, 375, 390, 768, 1024, and 1440 CSS pixels. Also test keyboard-only navigation, light and dark system themes, reduced motion, 200% zoom, and print preview for both legal pages.
 
-```text
-index.html
-styles.css
-robots.txt
-sitemap.xml
-README.md
-assets/favicon.svg
-assets/logo.svg
-apps/dreamkeeper/index.html
-apps/dreamkeeper/privacy-policy.html
-apps/dreamkeeper/terms-of-use.html
-apps/dreamkeeper/legal-notice.html
-apps/dreamkeeper/open-source-notices.html
+## Validate
+
+The project has no package manager or production build. A dependency-free structural validator is included:
+
+```sh
+node scripts/validate.mjs
+
+# HTML5 validation, if html5validator is installed
+html5validator --root . --also-check-css
+
+# XML syntax, if xmllint is installed
+xmllint --noout sitemap.xml
+
+# Validator JavaScript syntax
+node --check scripts/validate.mjs
+
+# Publication and link hygiene
+rg -n 'TODO|FIXME|localhost|example\.com' .
+rg -n "href=(\"#?\"|'#?')" .
 ```
+
+Before release, run Lighthouse against the served production-equivalent URL in both mobile and desktop modes. Targets are Performance 90+, Accessibility 95+, Best Practices 95+, and SEO 95+; investigate real issues rather than tuning only for scores.
+
+## Add an application
+
+Keep product pages in `apps/<slug>/`. Copy the small semantic card pattern marked by the `App card structure` comment in `index.html`, then supply only confirmed information.
+
+Each app card can include:
+
+- app name and short description;
+- icon with explicit `width`, `height`, and useful `alt` text, or an empty `alt` if the name is adjacent;
+- status such as `Coming soon` or `Available on Android`;
+- Google Play and App Store links only when their public listings exist;
+- product Privacy Policy and Terms links;
+- an accent through `style="--app-accent: #…"`;
+- an optional screenshot group using real, optimised WebP/AVIF assets.
+
+For a live store listing, replace the non-interactive availability text with a normal link whose accessible name identifies the store and app. Add `rel="external"` to external store links. Never use `href="#"`, an empty URL, or an image that imitates an official store badge.
+
+Add the app page and public legal pages to `sitemap.xml`. Update structured data with confirmed platform, category, description, and store URL. Do not add offers, ratings, prices, screenshots, release dates, or platform availability unless they are current and verifiable.
+
+The static, server-rendered card is intentionally preferred over a JavaScript configuration object: it remains visible to users and crawlers if JavaScript is unavailable, and one compact card does not justify a client-side renderer. If the catalogue grows enough to make duplication error-prone, introduce a small build-time template rather than runtime rendering or a heavy framework.
+
+## Store links and release status
+
+DreamKeeper is currently shown as `Coming soon on Android` because no public Google Play URL is present in the repository. When the listing is live:
+
+1. replace the status text and explanatory sentence on `apps/dreamkeeper/index.html`;
+2. add the real Google Play URL to the DreamKeeper card on `index.html`;
+3. add the store URL to DreamKeeper JSON-LD as `installUrl`;
+4. verify the listing description, Data safety answers, pricing, and product model against the website and legal pages.
+
+Do not add an App Store button until an iOS version and public listing exist.
+
+## Legal maintenance
+
+The current policies document the behavior recorded for DreamKeeper `1.0.0+2`: local SQLite records, disabled Android system backup, user-initiated JSON/CSV transfer, Google AdMob and UMP, Google Play Billing, local notifications, no accounts, no developer backend, no cloud sync, and no developer analytics or crash-reporting service.
+
+Before every app release, compare the production manifest, SDK dependency graph, consent configuration, billing product, data export/import behavior, store Data safety form, and user-facing purchase copy with:
+
+- `privacy-policy.html`;
+- `terms-of-use.html`;
+- `legal-notice.html`;
+- `open-source-notices.html`.
+
+Obtain appropriate legal review for the publisher's business form, address disclosure duties, consumer terms, GDPR/UK GDPR bases, advertising consent, and governing law. The repository documentation is not a substitute for jurisdiction-specific legal advice.
+
+## Publish with GitHub Pages
+
+1. Replace all publication placeholders and complete the release checks above.
+2. Commit the reviewed static files to the default branch.
+3. In GitHub, open **Settings → Pages**.
+4. Choose **Deploy from a branch**, the `main` branch, and `/ (root)`.
+5. Wait for the deployment, then verify the canonical production URL and every URL in `sitemap.xml`.
+6. Confirm that `robots.txt`, `sitemap.xml`, social images, favicon, CSS, and nested app pages return successfully under the repository subpath.
+7. Submit the final public Privacy Policy URL to Google Play Console and ensure it matches the app's Data safety answers.
+
+For a future custom domain, follow GitHub Pages DNS instructions, commit the generated `CNAME` if needed, and replace all absolute production URLs. Relative navigation does not need to change.
