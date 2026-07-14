@@ -54,6 +54,10 @@ for (const file of htmlFiles) {
   if (!/<head>\s*<!-- Google tag \(gtag[.]js\) -->/i.test(source)) {
     errors.push(`${name}: Google tag must appear immediately after <head>`);
   }
+  const analyticsScripts = [...source.matchAll(/<script\s+src=["']([^"']*assets\/analytics[.]js)["']\s+defer><\/script>/gi)];
+  if (analyticsScripts.length !== 1) errors.push(`${name}: expected exactly one deferred analytics.js script`);
+  if (/\sonclick\s*=/i.test(source)) errors.push(`${name}: inline onclick handlers are not allowed`);
+  if (/support@chlobystop[.]pl/i.test(source)) errors.push(`${name}: contains obsolete support email`);
   const title = source.match(/<title>([^<]+)<\/title>/i)?.[1];
   const canonical = source.match(/<link\s[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)?.[1];
   if (!title) errors.push(`${name}: missing or empty title`);
