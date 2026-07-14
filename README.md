@@ -19,7 +19,7 @@ Search for all remaining placeholders with:
 rg -n '\[(LEGAL NAME|REGISTERED ADDRESS|PRIVACY EMAIL|GOVERNING LAW / JURISDICTION)\]'
 ```
 
-The configured support address is `support@chlobystop.pl`. Confirm that this mailbox is monitored before release. The privacy address may be the same mailbox, but that must be an explicit publisher decision.
+The configured support address is `support@averything.family`. Confirm that this mailbox is monitored before release. The privacy address may be the same mailbox, but that must be an explicit publisher decision.
 
 The public base URL is `https://averything.family/`. Keep every canonical URL, Open Graph and Twitter image URL, JSON-LD URL, `robots.txt`, and `sitemap.xml` aligned with it.
 
