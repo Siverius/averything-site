@@ -2,7 +2,7 @@
 
 The publication website for AVeryThing, a family-made collection of focused mobile apps. The first product is DreamKeeper, an Android baby sleep tracker for parents and guardians.
 
-The site uses plain HTML and CSS. It has no build step, runtime dependency, cookies, analytics, advertising, external fonts, external scripts, contact form, or backend. This keeps it fast and directly compatible with GitHub Pages.
+The site uses plain HTML and CSS. It has no build step, runtime dependency, advertising, external fonts, contact form, or backend. Google Analytics is loaded through the Google tag on every page; no other external scripts are used. The static site remains directly compatible with GitHub Pages.
 
 ## Publication blockers
 

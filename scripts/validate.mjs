@@ -46,6 +46,14 @@ for (const file of htmlFiles) {
   if (!/<meta\s[^>]*name=["']viewport["']/i.test(source)) errors.push(`${name}: missing viewport metadata`);
   if (!/<meta\s[^>]*name=["']description["']/i.test(source)) errors.push(`${name}: missing meta description`);
   if (!/<link\s[^>]*rel=["']canonical["']/i.test(source)) errors.push(`${name}: missing canonical link`);
+  const googleTagLoaderCount = (source.match(/googletagmanager[.]com\/gtag\/js[?]id=G-RL3QZ7V197/g) ?? []).length;
+  const googleTagConfigCount = (source.match(/gtag\(['"]config['"],\s*['"]G-RL3QZ7V197['"]\)/g) ?? []).length;
+  if (googleTagLoaderCount !== 1 || googleTagConfigCount !== 1) {
+    errors.push(`${name}: expected exactly one Google tag for G-RL3QZ7V197`);
+  }
+  if (!/<head>\s*<!-- Google tag \(gtag[.]js\) -->/i.test(source)) {
+    errors.push(`${name}: Google tag must appear immediately after <head>`);
+  }
   const title = source.match(/<title>([^<]+)<\/title>/i)?.[1];
   const canonical = source.match(/<link\s[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)?.[1];
   if (!title) errors.push(`${name}: missing or empty title`);
