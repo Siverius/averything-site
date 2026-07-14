@@ -21,7 +21,7 @@ rg -n '\[(LEGAL NAME|REGISTERED ADDRESS|PRIVACY EMAIL|GOVERNING LAW / JURISDICTI
 
 The configured support address is `support@chlobystop.pl`. Confirm that this mailbox is monitored before release. The privacy address may be the same mailbox, but that must be an explicit publisher decision.
 
-The public base URL is currently `https://siverius.github.io/averything-site/`. Confirm that this is the final production URL. If it changes, update every canonical URL, Open Graph and Twitter image URL, JSON-LD URL, `robots.txt`, and `sitemap.xml`.
+The public base URL is `https://averything.family/`. Keep every canonical URL, Open Graph and Twitter image URL, JSON-LD URL, `robots.txt`, and `sitemap.xml` aligned with it.
 
 ## Project structure
 
