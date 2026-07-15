@@ -2,24 +2,11 @@
 
 The publication website for AVeryThing, a family-made collection of focused mobile apps. The first product is DreamKeeper, an Android baby sleep tracker for parents and guardians.
 
-The site uses plain HTML and CSS. It has no build step, runtime dependency, advertising, external fonts, contact form, or backend. Google Analytics is loaded through the Google tag on every page; no other external scripts are used. The static site remains directly compatible with GitHub Pages.
+The site uses plain HTML and CSS. It has no build step, runtime dependency, advertising, external fonts, contact form, or backend. Google Analytics 4 is loaded through the Google tag on every page, and `assets/analytics.js` measures selected link clicks; no other external scripts are used. The static site remains directly compatible with GitHub Pages.
 
-## Publication blockers
+## Publication checks
 
-The legal pages intentionally contain visible placeholders because the repository does not confirm the required publisher details. **Do not publish the legal pages or submit their URLs to Google Play until every placeholder is replaced and reviewed:**
-
-- `[LEGAL NAME]`
-- `[REGISTERED ADDRESS]`
-- `[PRIVACY EMAIL]`
-- `[GOVERNING LAW / JURISDICTION]`
-
-Search for all remaining placeholders with:
-
-```sh
-rg -n '\[(LEGAL NAME|REGISTERED ADDRESS|PRIVACY EMAIL|GOVERNING LAW / JURISDICTION)\]'
-```
-
-The configured support address is `support@averything.family`. Confirm that this mailbox is monitored before release. The privacy address may be the same mailbox, but that must be an explicit publisher decision.
+The legal pages identify the developer and publisher as `JDG DZMITRY SERHIYENIA`, use `support@averything.family` for support and privacy requests, and state that the business address is available upon request where required by applicable law. Confirm that these details remain accurate, that the mailbox is monitored, and that the address wording satisfies the publisher's applicable disclosure obligations before release.
 
 The public base URL is `https://averything.family/`. Keep every canonical URL, Open Graph and Twitter image URL, JSON-LD URL, `robots.txt`, and `sitemap.xml` aligned with it.
 
